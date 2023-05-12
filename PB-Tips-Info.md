@@ -1,14 +1,14 @@
-<h1> <div align="center">
+<div align="center">
 
-**THIS IS NOT FINISHED YET**
+# **THIS IS NOT FINISHED YET**
 
-**SEE STATUS AND UPDATES HERE: [Our Trello Board](https://trello.com/invite/b/UHThezVB/ATTI4fb3d1d7ddcd06c00ac0d8b9a84c2952CBF844F7/pb-tips-index)**
+# **SEE STATUS AND UPDATES HERE: [Our Trello Board](https://trello.com/invite/b/UHThezVB/ATTI4fb3d1d7ddcd06c00ac0d8b9a84c2952CBF844F7/pb-tips-index)**
 
-</h1> </div>
+</div>
 
 <div align="center">
 
-<h1>Pinewood Builders Tips</h1>
+# Pinewood Builders Tips
 
 This is an **UNOFFICIAL** list of tips and info from various sources condensed into one page for reading for ease of use. There are different section for tips which are listed below.
 
@@ -20,11 +20,11 @@ A much nicer and more frequently updated version of the Tip Handbook on this [Gi
 
 <hr>
 
-<h3>Latest Update:</h3>
+### Latest Update:
 
 N/A
 
-<h3> Index: </h3>
+###  Index: 
 
 Post 1: Post Info
 
@@ -36,7 +36,7 @@ Post 4: PBST Tips and Info
 
 Post 5: TMS Tips and Info
 
-<h3> Links: </h3>
+###  Links: 
 
 <details>
 
@@ -92,7 +92,7 @@ Post 5: TMS Tips and Info
 
 </details>
 
-<h3> Misc: </h3>
+###  Misc: 
 
 Massive Credit to:
 
@@ -102,4 +102,4 @@ They all either provided key contributions or helped out with making several par
 
 For any queries/suggestions please message me on discord or roblox.
 
-<h2><div align="center">Created & Maintained by Atmois7</div></h2>
+## <div align="center">Created & Maintained by Atmois7</div>
