@@ -1,6 +1,6 @@
 # PB Tips
 
-- [Info]()
+- [Info](https://github.com/Lunar-Orbit1/PINEWOOD-utils/wiki/PB-Tips-Info)
 - [General Tips]()
 - [PET Tips]()
 - [PBST Tips]()
