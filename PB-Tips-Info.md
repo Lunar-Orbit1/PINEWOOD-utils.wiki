@@ -14,7 +14,7 @@ This is an **UNOFFICIAL** list of tips and info from various sources condensed i
 
 A full credit list, to do list and index of the page is on our [Trello Board](https://trello.com/invite/b/UHThezVB/ATTI4fb3d1d7ddcd06c00ac0d8b9a84c2952CBF844F7/pb-tips-index) So please reference that for any queries.
 
-A much nicer and more frequently updated version of the Tip Handbook on this [GitHub Page](https://github.com/Lunar-Orbit1/PINEWOOD-utils/wiki/PB-Tips-Info)!
+A much nicer and more frequently updated version of the Tip Handbook is on this [GitHub Page](https://github.com/Lunar-Orbit1/PINEWOOD-utils/wiki/PB-Tips-Info)!
 
 </div>
 
