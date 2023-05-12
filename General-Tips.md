@@ -2,7 +2,7 @@
 
 # General Tips & Info 
 
-PB LOGO
+<img src="https://static.wikia.nocookie.net/pinewood/images/9/95/Png_%2816%29.png/revision/latest/scale-to-width-down/1000?cb=20221113205400"  width="30%" height="30%">
 
 
 
