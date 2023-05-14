@@ -36,11 +36,11 @@
 
 PET:
 
-<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f7a6741e401e9a3856/download/version%3D1%26uuid%3D331E5158-0A1D-46A6-B4D3-D7AF35335CE1%26mode%3Dcompatible%26noloc%3D0.png" width="30%" height="30%">
+<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f7a6741e401e9a3856/download/version%3D1%26uuid%3D331E5158-0A1D-46A6-B4D3-D7AF35335CE1%26mode%3Dcompatible%26noloc%3D0.png" width="60%" height="60%">
 
 PBST:
 
-<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f5f14b72c28d997fc1/download/version%3D1%26uuid%3D98680CE0-7604-4D6B-9C08-D2677CFAAA57%26mode%3Dcompatible%26noloc%3D0.png" width="30%" height="30%">
+<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f5f14b72c28d997fc1/download/version%3D1%26uuid%3D98680CE0-7604-4D6B-9C08-D2677CFAAA57%26mode%3Dcompatible%26noloc%3D0.png" width="60%" height="60%">
 
 ### Full Credit for theses Images go to 4yko
 
