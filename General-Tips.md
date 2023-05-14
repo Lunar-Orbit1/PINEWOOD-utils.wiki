@@ -2,7 +2,7 @@
 
 # General Tips & Info 
 
-<img src="https://tr.rbxcdn.com/d304095678b6abdf04c97d35919545db/420/420/Decal/Png" width="30%" height="30%">
+<img src="https://tr.rbxcdn.com/d304095678b6abdf04c97d35919545db/420/420/Decal/Png">
 
 </div>
 
@@ -36,11 +36,11 @@
 
 PET:
 
-<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f7a6741e401e9a3856/download/version%3D1%26uuid%3D331E5158-0A1D-46A6-B4D3-D7AF35335CE1%26mode%3Dcompatible%26noloc%3D0.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f7a6741e401e9a3856/download/version%3D1%26uuid%3D331E5158-0A1D-46A6-B4D3-D7AF35335CE1%26mode%3Dcompatible%26noloc%3D0.png">
 
 PBST:
 
-<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f5f14b72c28d997fc1/download/version%3D1%26uuid%3D98680CE0-7604-4D6B-9C08-D2677CFAAA57%26mode%3Dcompatible%26noloc%3D0.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f5f14b72c28d997fc1/download/version%3D1%26uuid%3D98680CE0-7604-4D6B-9C08-D2677CFAAA57%26mode%3Dcompatible%26noloc%3D0.png">
 
 ### Full Credit for theses Images go to 4yko
 
@@ -201,7 +201,7 @@ PBST:
 <details>
 <summary> 4.27: There are two core zones: Outer Core - Allows you in as long as you have any valid core protection at any temprature. Inner Core - Under 3k you can use anything to enter it but after 3k you are required to wear the hazmat suit. Area is beyond the circular holes you fall into. </summary>
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb78/attachments/6401f166310c487915b9028c/download/image.png" width="30%" height="30%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb78/attachments/6401f166310c487915b9028c/download/image.png">
 
 </details>
 
@@ -219,7 +219,7 @@ PBST:
 
 <summary> 5.1: Core Chart </summary>
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fba6/attachments/6401f166310c487915b902a7/download/image.jpeg" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fba6/attachments/6401f166310c487915b902a7/download/image.jpeg">
 
 </details>
 
@@ -327,15 +327,15 @@ Inside of 1A
 
 TMS:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b9027a/download/TMSUniforms.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b9027a/download/TMSUniforms.png">
 
 PET:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b90271/download/PETUniforms.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b90271/download/PETUniforms.png">
 
 PBST:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b90268/download/PBSTUniforms.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b90268/download/PBSTUniforms.png">
 
 </details>
 
@@ -599,23 +599,23 @@ The most simple stable combination is the 1 fan, 0 lasers, coolant Off and RP 1.
 
 L0: 
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/646094634a4df0267311e8fd/download/L0.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/646094634a4df0267311e8fd/download/L0.png">
 
 L1:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/64609464006727bf9c1019c3/download/L1.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/64609464006727bf9c1019c3/download/L1.png">
 
 L2:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/64609466354e4e4249dfa744/download/L2.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/64609466354e4e4249dfa744/download/L2.png">
 
 L3:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/646094677886d98a7fd9a0ed/download/L3.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/646094677886d98a7fd9a0ed/download/L3.png">
 
 L4:
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/6460946805645597a5b6e374/download/L4.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/6460946805645597a5b6e374/download/L4.png">
 
 </details>
 
@@ -628,23 +628,23 @@ L4:
 
 Shop:
 
-<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328990bd287314e083dbe/download/Shop.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328990bd287314e083dbe/download/Shop.png">
 
 Mainframe:
 
-<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/6403289833371ffac21495c1/download/Mainframe.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/6403289833371ffac21495c1/download/Mainframe.png">
 
 Coolant:
 
-<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/6403289797f7697bad94491a/download/Coolant.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/6403289797f7697bad94491a/download/Coolant.png">
 
 AC:
 
-<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328961d712c4d562325bd/download/AC.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328961d712c4d562325bd/download/AC.png">
 
 1E:
 
-<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328959af6abf32bae2e38/download/1E.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328959af6abf32bae2e38/download/1E.png">
 
 </details>
 
