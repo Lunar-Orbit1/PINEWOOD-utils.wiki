@@ -31,6 +31,21 @@
 
 **1.11:** It's always a good idea to screen record whilst at an event thorough apps such as OBS, Medal, Nvidia GeForce or Gamebar if you see a rulebreaker you don't have to worry about getting evidence as you are already recording.
 
+<details>
+<summary>1.12: On Duty Info</summary>
+
+PET:
+
+<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f7a6741e401e9a3856/download/version%3D1%26uuid%3D331E5158-0A1D-46A6-B4D3-D7AF35335CE1%26mode%3Dcompatible%26noloc%3D0.png" width="30%" height="30%">
+
+PBST:
+
+<img src="https://trello.com/1/cards/645bfd3833ffaf822546aa80/attachments/646003f5f14b72c28d997fc1/download/version%3D1%26uuid%3D98680CE0-7604-4D6B-9C08-D2677CFAAA57%26mode%3Dcompatible%26noloc%3D0.png" width="30%" height="30%">
+
+### Full Credit for theses Images go to 4yko
+
+</details>
+
 </details>
 
 
