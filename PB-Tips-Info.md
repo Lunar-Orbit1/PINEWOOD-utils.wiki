@@ -1,9 +1,5 @@
 <div align="center">
 
-# **THIS IS NOT FINISHED YET**
-
-# **SEE STATUS AND UPDATES HERE: [Our Trello Board](https://trello.com/invite/b/UHThezVB/ATTI4fb3d1d7ddcd06c00ac0d8b9a84c2952CBF844F7/pb-tips-index)**
-
 </div>
 
 <div align="center">
