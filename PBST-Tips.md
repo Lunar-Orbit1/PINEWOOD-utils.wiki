@@ -2,7 +2,7 @@
 
 <h1>PBST Tips & Info</h1>
 
-<img src="https://tr.rbxcdn.com/6dd76ec71cf9ba0384c52deb66320c75/420/420/Decal/Png" width="30%" height="30%">
+<img src="https://tr.rbxcdn.com/6dd76ec71cf9ba0384c52deb66320c75/420/420/Decal/Png">
 
 </div>
 
