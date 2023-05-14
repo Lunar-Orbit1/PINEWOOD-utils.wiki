@@ -4,4 +4,4 @@
 - [General Tips](https://github.com/Lunar-Orbit1/PINEWOOD-utils/wiki/General-Tips)
 - [PET Tips](https://github.com/Lunar-Orbit1/PINEWOOD-utils/wiki/PET-Tips)
 - [PBST Tips]()
-- [TMS Tips]()
+- [TMS Tips](https://github.com/Lunar-Orbit1/PINEWOOD-utils/wiki/TMS-Tips)
