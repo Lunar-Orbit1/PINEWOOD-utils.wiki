@@ -18,7 +18,7 @@
 
 **1.3:** No on-duty members of any sub-group may carry the tools of another sub-group. This may result in disciplinary action and if during events a possible raid blacklist.
 
-**1.4:** To be marked as a on-duty member you must have the official uniform and have your ranktag set to that group (!Setgroup *Subgroup*). There are some exceptions which are mentioned inside the relevant handbook FAQ's.
+**1.4:** To be marked as a on-duty member you must have the official uniform and have your ranktag set to that group (!setgroup [Subgroup]). There are some exceptions which are mentioned inside the relevant handbook FAQ's.
 
 **1.5:** If you see a event host/HR trying to discipline someone, do not kill them or the person they are disiplining, it is already hard enough disciplining LR without being killed in the middle of it. It doesn't matter where it is happening, except when in a small room like RP, it's easy to just ignore them, and then fight them when the host is done with disciplining them and when it is you who is being disciplined, do not try to run away or kill the person talking to you. We are helping you. If you kill us or run away, we will not give you a second chance and we will just send in the punishment right away, so let hosts & HR's, help you.
 
