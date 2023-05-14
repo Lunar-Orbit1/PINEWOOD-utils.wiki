@@ -2,7 +2,7 @@
 
 <h1>TMS Tips & Info</h1>
 
-<img src="https://tr.rbxcdn.com/fcd46476fad14c0442d8c5f72596a9f5/420/420/Decal/Png" width="30%" height="30%">
+<img src="https://tr.rbxcdn.com/fcd46476fad14c0442d8c5f72596a9f5/420/420/Decal/Png">
 
 </div>
 
@@ -35,7 +35,7 @@ Once its lit get out, the explosions may kill you/launch you out the map which w
 <details>
 <summary> 1.4: The best nuke lighting position is just before the train enters the tunnel to the loop.</summary>
 
-<img src="https://trello.com/1/cards/6401f162310c487915b8fb6c/attachments/6401f166310c487915b90283/previews/6401f166310c487915b9028a/download/image.png" width="60%" height="60%">
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb6c/attachments/6401f166310c487915b90283/previews/6401f166310c487915b9028a/download/image.png">
 
 
 </details>
