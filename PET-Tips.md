@@ -2,7 +2,7 @@
 
 <h1>PET Tips & Info</h1>
 
-<img src="https://tr.rbxcdn.com/2328d8680ff3bfc978ae018f2c14b761/420/420/Decal/Png" width="30%" height="30%">
+<img src="https://tr.rbxcdn.com/2328d8680ff3bfc978ae018f2c14b761/420/420/Decal/Png">
 
 </div>
 
