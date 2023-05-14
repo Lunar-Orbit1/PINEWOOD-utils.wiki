@@ -2,10 +2,7 @@
 
 # General Tips & Info 
 
-<img src="https://static.wikia.nocookie.net/pinewood/images/9/95/Png_%2816%29.png/revision/latest/scale-to-width-down/1000?cb=20221113205400"  width="30%" height="30%">
-
-
-
+<img src="https://tr.rbxcdn.com/d304095678b6abdf04c97d35919545db/420/420/Decal/Png" width="30%" height="30%">
 
 </div>
 
@@ -66,14 +63,8 @@
 
 **2.13:** Before entering core or e-coolant, make sure you have all your med kits. There are no med kit givers in close proximity to those areas.
 
-<details>
-<summary> 2.14: Hide behind cargo crates to be able to shoot enemies which makes it harder for you to be shot. </summary>
+**2.14:** Hide behind cargo crates to be able to shoot enemies which makes it harder for you to be shot. 
 
-Cargo Crate Photo
-
-</details>
-
-<br>
 
 </details>
 
@@ -92,16 +83,19 @@ Cargo Crate Photo
 <details>
 <summary> 3.4: If the enemy has e-coolant, the easiest ways to break the door based on ranks. Melee is always better to use then ranged. </summary>
 
-**Recruit/Cadet/PET/Neutral:** OP SMG, Credit Guns/Gamma, Baby Crowbar, Baton
+**Recruit/Cadet/PET/Neutral:** OP SMG, RPG, Credit Guns/Gamma, Baby Crowbar, Baton
+
 **Trooper/T1:** Group Pistol/Gamma, Crowbar/Baton
+
 **Operative/T2:** Group Rifle/Gamma, Crowbar/Baton
-**Captain/T3 & ET:** Group SMG/Gamma, Crowbar Baton.
+
+**Captain/T3 & ET:** Group SMG/Gamma, Crowbar Baton
+
 **Inquisitor/SD:** UPG Group Rifle/Katana
+
 **Instructor/Trainer:** UPG SMG/Katana
 
 </details>
-
-<br>
 
 <details>
 <summary> 3.5: Misc Tips </summary>
@@ -120,7 +114,6 @@ Cargo Crate Photo
 
 </details>
 
-<br>
 
 </details>
 
@@ -179,7 +172,7 @@ Cargo Crate Photo
 **4.25:** E-Coolant Door Code: 5334118
 
 <details>
-<summary> 4.26: Best Way to Obtrain the Tools </summary>
+<summary> 4.26: Best Way to Obtain the Tools </summary>
 
 **TMS:** Lobby > Hideout > Credit Shop > Hazmat/Fire Suit, Med Kit, Fire Extinguisher & Health Boost > Focus Location
 
@@ -189,18 +182,15 @@ Cargo Crate Photo
 
 </details>
 
-<br>
 
 <details>
-<summary> 4.27: There are two core zones: the outer core - allows you in as long as you have any valid core protection at any temprature. The inner core - under 3k you can use anything to enter it but after 3k you are required to wear the hazmat suit. Area is beyond the circular holes you fall into. </summary>
+<summary> 4.27: There are two core zones: Outer Core - Allows you in as long as you have any valid core protection at any temprature. Inner Core - Under 3k you can use anything to enter it but after 3k you are required to wear the hazmat suit. Area is beyond the circular holes you fall into. </summary>
 
-Core Zone Photo
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb78/attachments/6401f166310c487915b9028c/download/image.png" width="30%" height="30%">
 
 </details>
 
-
 <br>
-
 
 </details>
 
@@ -214,7 +204,7 @@ Core Zone Photo
 
 <summary> 5.1: Core Chart </summary>
 
-CORE CHART IMAGE
+<img src="https://trello.com/1/cards/6401f162310c487915b8fba6/attachments/6401f166310c487915b902a7/download/image.jpeg" width="60%" height="60%">
 
 </details>
 
@@ -294,12 +284,19 @@ Activity and Leadership skills are mostly only considered for Host/HR Ranks.
 <summary> 6.0: Jetpack Refuel Stations </summary>
 
 Mainframe Side of Decontamination Chamber
+
 Hallway to Launch Silos Control Room
+
 Beside the UFO in the Computer Labs
+
 Next to Train Tracks in Coolant Sector
+
 PBRF Cargo Elevator
+
 Outside PBST HQ
+
 TMS Hideout
+
 Inside of 1A
 
 </details>
@@ -313,7 +310,17 @@ Inside of 1A
 
 [List of Uniforms](https://docs.google.com/spreadsheets/d/10k12NUlhTHcaP8XLJTRFelDeG4lm0bnLDASKE1NC7Qo)
 
-UNIFORM PHOTOS
+TMS:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b9027a/download/TMSUniforms.png" width="60%" height="60%">
+
+PET:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b90271/download/PETUniforms.png" width="60%" height="60%">
+
+PBST:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb56/attachments/6401f166310c487915b90268/download/PBSTUniforms.png" width="60%" height="60%">
 
 </details>
 
@@ -325,40 +332,71 @@ UNIFORM PHOTOS
 <summary> 8.0: Abbreviations </summary>
 
 ## **General Terms:**
+
 KoS - _Kill on Sight_
+
 SK - _Spawn Kill_
+
 RK - _Random Kill_
+
 TK - _Team Kill_
+
 MRK - _Mass Random Kill_
+
 YSR - _Yes Survivor Run_
+
 NSR - _No Survivor Run_
+
 RP - _Reactor Power_
+
 AC - _Admin Control_
+
 StS - _Shoulder to Shoulder_
+
 SFL - _Single File Line_
+
 DFL - _Double File Line_
+
 TFL - _Triple File Line_
 
 ## **Groups:** (Can be used with `!setgroup` )
+
 PB - _Pinewood Builders_
+
 PBST - _Pinewood Builders Security Team_
+
 TMS - _The Mayhem Syndicate_
+
 PET - _Pinewood Emergency Team_
+
 PBM - _Pinewood Builders Media_
+
 PBQA - _Pinewood Builders Quality Assurance_
+
 PIA - _Pinewood Intelligence Agency_
+
 PBV - _Pinewood Builders Veterans_
+
 PBA - _Pinewood Builders Aerospace_
+
 PHA - _Pinewood Historical Archive_
 
 ## **Games:**
-PBCC - _Pinewood Builders Computer Core._
-PBDSF - _Pinewood Builders Data Storage Facility._
+
+PBCC - _Pinewood Builders Computer Core_
+
+PBDSF - _Pinewood Builders Data Storage Facility_
+
 PBSTAC - _Pinewood Builders Security Team Activity Centre_
+
 PBHQ - _Pinewood Builders Headquarters_
+
 MM - _Mega Miners_
+
 PBOP - _Pinewood Builders Oil Platform_
+
 TMSRS - _Rynver Stronghold_
+
 PBVEC - _Pinewood Builders Virtual Enrichment Centre_
 
 ## Ranks: 
@@ -366,16 +404,23 @@ PBVEC - _Pinewood Builders Virtual Enrichment Centre_
 ### PBST:
 
 T1 - _Tier 1_
+
 T2 - _Tier 2_
+
 T3 - _Tier 3_
+
 ET - _Elite Tier_
+
 SD - _Special Defence_
 
 ### PET:
 
 RH - _Rescue Hero_
+
 TR - _Trained Respondent_
+
 DR - _Dedicated Respondent_
+
 ER - _Elite Respondent_
 
 
@@ -389,13 +434,21 @@ ER - _Elite Respondent_
 <summary> 9.0: Med-Kit Givers </summary>
 
 Mainframe Side of the Decontamination Chamber
+
 Hallway Leading into the Launch Silos Room
+
 PBRF Cargo Elevator
+
 Outside of PBST HQ
+
 Spawn Hallway
+
 Coolant Sector
+
 Cargo bay 1A
+
 TMS Hideout
+
 PET HQ
 
 </details>
@@ -410,30 +463,43 @@ PET HQ
 ### Credit:
 
 Pistol: _9 (15)_
+
 Rifle: _24 (37)_
+
 Rocket Launcher: _75_ (_90)_
 
 ### OP:
 
 Pistol: _18 (30)_
+
 Rifle: _45 (75)_
+
 SMG: _10 (15)_
+
 Gamma: _10 (35)_
 
 ### PBST/TMS:
 
 Baby Crowbar: _1 (5)_
+
 Crowbar: _5 (10)_
+
 Pistol: _26 (40)_
+
 Rifle: _50 (75)_
+
 SMG: _12 (14)_
+
 Sentry: _7.5_
+
 Katana: _10 (35)_
 
 ### PBST/TMS Upgraded:
 
 Pistol: _34 (49)_
+
 Rifle: _75 (90)_
+
 SMG: _15 (22)_
 
 
@@ -446,28 +512,38 @@ SMG: _15 (22)_
 <summary> 11.0: Core Temp Control </summary>
 
 The temperature is updated every 8 seconds, use this to your advantage when controlling the temperature.
-The most simple stable combination is the 1 Fan, 0 Lasers, Coolant Off and RP 1.
+The most simple stable combination is the 1 fan, 0 lasers, coolant Off and RP 1.
 
 ## Cooling:
 
 ### Fans:
+
 -2 Degrees each
+
 -1 Degrees Each if powering on or off
 
 ### Coolant:
+
 -14 Degrees
+
 -12 Degrees if pipe is broken
 
 ### Heating:
 
 ### Lasers:
+
 +2 Degrees each
+
 +1 Degrees each if powering on or off
 
 ### RP:
+
 1: +2 Degrees
+
 2: +8 Degrees
+
 3: +11 Degrees
+
 4: +14 Degrees
 
 ### Plasma:
@@ -483,11 +559,17 @@ The most simple stable combination is the 1 Fan, 0 Lasers, Coolant Off and RP 1.
 <summary> 12.0: Positioning Commands </summary>
 
 **Left Face:** Turn 90 degrees left from where you are.
+
 **Right Face:** Turn 90 degrees right from where you are.
+
 **Left Slant/Incline:** Turn 45 degrees left from where you are.
+
 **Right Slant/Incline:** Turn 45 degrees right from where you are.
+
 **Control Face:** Look towards the host.
+
 **Centre Face:** Face the podium.
+
 **About Face:** Turn 180 degrees from where you are.
 
 </details>
@@ -500,7 +582,25 @@ The most simple stable combination is the 1 Fan, 0 Lasers, Coolant Off and RP 1.
 
 <summary> 13.0: Facility Maps </summary>
 
-MAP PHOTOS
+L0: 
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/646094634a4df0267311e8fd/download/L0.png" width="60%" height="60%">
+
+L1:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/64609464006727bf9c1019c3/download/L1.png" width="60%" height="60%">
+
+L2:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/64609466354e4e4249dfa744/download/L2.png" width="60%" height="60%">
+
+L3:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/646094677886d98a7fd9a0ed/download/L3.png" width="60%" height="60%">
+
+L4:
+
+<img src="https://trello.com/1/cards/6401f162310c487915b8fb0a/attachments/6460946805645597a5b6e374/download/L4.png" width="60%" height="60%">
 
 </details>
 
@@ -511,7 +611,25 @@ MAP PHOTOS
 
 <summary> 14.0: Vent Maps </summary>
 
-VENT MAP PHOTOS
+Shop:
+
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328990bd287314e083dbe/download/Shop.png" width="60%" height="60%">
+
+Mainframe:
+
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/6403289833371ffac21495c1/download/Mainframe.png" width="60%" height="60%">
+
+Coolant:
+
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/6403289797f7697bad94491a/download/Coolant.png" width="60%" height="60%">
+
+AC:
+
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328961d712c4d562325bd/download/AC.png" width="60%" height="60%">
+
+1E:
+
+<img src="https://trello.com/1/cards/64027e1d66e07c53cacb4afa/attachments/640328959af6abf32bae2e38/download/1E.png" width="60%" height="60%">
 
 </details>
 
