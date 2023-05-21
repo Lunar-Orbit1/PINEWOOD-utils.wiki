@@ -1,3 +1,5 @@
 Welcome to the PINEWOOD-utils wiki!
 
-This is being worked on.
+Home of the PB Tips handbook!
+
+Currently maintained by Atmois
