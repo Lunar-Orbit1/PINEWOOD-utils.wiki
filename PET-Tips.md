@@ -47,17 +47,15 @@
 
 **1.19:** Always check gens and car park for fire they are often overlooked, and that fire will just cause more problems.
 
-**1.20:** Always check gens and car park for fire they are often overlooked, and that fire will just cause more problems.
+**1.20:** Always keep gens full, it makes everyone’s life easier when there is a blackout.
 
-**1.21:** Always keep gens full, it makes everyone’s life easier when there is a blackout.
+**1.21:** Keep both medkits in your hotbar since it can heal yourself whilst the PET medkit cannot.
 
-**1.22:** Keep both medkits in your hotbar since it can heal yourself whilst the PET medkit cannot.
+**1.22:** When clearing parking lot, you can get bugged under the map. Use !light to see if there are any black seats on the ground and avoid them or if you see a red driver seat, look at it. If it has a stud pattern on the top it is safe to touch however if it has an x pattern it will glitch you under the map.
 
-**1.23:** When clearing parking lot, you can get bugged under the map. Use !light to see if there are any black seats on the ground and avoid them or if you see a red driver seat, look at it. If it has a stud pattern on the top it is safe to touch however if it has an x pattern it will glitch you under the map.
+**1.23:** You can use the console in PET HQ to activate the fire suppression system, for 1a and the main transit area. Use this when TMS has control over 1A before rushing.
 
-**1.24:** You can use the console in PET HQ to activate the fire suppression system, for 1a and the main transit area. Use this when TMS has control over 1A before rushing.
-
-**1.25:** If a train is on fire, driven by a enemy (KoS, Anti or TMS) or about to explode you may fly into the window with a jetpack to quickly derail it.
+**1.24:** If a train is on fire, driven by a enemy (KoS, Anti or TMS) or about to explode you may fly into the window with a jetpack to quickly derail it.
 
 </details>
 
